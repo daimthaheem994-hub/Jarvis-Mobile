@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "JARVIS",
+    "slug": "jarvis-voice-assistant",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.daim.jarvisassistant",
+      "versionCode": 1
+    },
+    "plugins": [
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "JARVIS ko voice commands sunne ke liye microphone ki permission chahiye."
+        }
+      ]
+    ]
+  }
+}
